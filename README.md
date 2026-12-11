@@ -15,7 +15,7 @@ Update the styling to be more attractive. It would also be nice to have the item
 ## Licence Info
 MIT License
 
-Copyright (c) 2021 Michael Joseph Gaultney
+Copyright (c) 2021 mjgaultney
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
